@@ -1,9 +1,6 @@
 # Prayer Guide
 
 A simple guided rosary for your phone. Tap the cross, a bead or a decade, and a line leads to a small card telling you what to pray there.
-
-**Open it:** https://fredericbicandi.github.io/prayer-guide/
-
 It fits on one screen with no scrolling, and the colours are dim and warm so it is easy on the eyes at bedtime or in a quiet church.
 
 ## How to pray it
