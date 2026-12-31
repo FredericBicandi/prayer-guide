@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Prayer Guide</title>
+    <meta
+      name="description"
+      content="A simple guided rosary. Tap the cross, a bead or a decade to see what to pray there."
+    />
+    <meta name="theme-color" content="#1a1715" />
+    <link rel="icon" type="image/png" href="assets/images/icon.png" />
+    <link rel="apple-touch-icon" href="assets/images/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Noto+Naskh+Arabic:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Prayer Guide</h1>
+      <span id="mini" hidden></span>
+    </header>
+
+    <main>
+      <div id="stage">
+        <svg id="ros" role="group" aria-label="Rosary">
+          <g id="root"></g>
+          <path id="line" pathLength="1" />
+        </svg>
+        <div id="time" role="timer" hidden></div>
+        <button id="key" type="button" hidden></button>
+        <div id="card" aria-live="polite"></div>
+      </div>
+
+      <!-- Edit the five keys here: phones read them from this list too -->
+      <aside>
+        <h2>Five keys to prayer</h2>
+        <p>Be still, talk freely, trust fully, let go, love others.</p>
+        <ol id="keys">
+          <li><b>Stillness</b><span>Spend quiet time with God, staying present instead of drifting.</span></li>
+          <li><b>Constant, natural conversation</b><span>Talk to Him in your own words, all through the day.</span></li>
+          <li><b>Gratitude and belief</b><span>Give thanks, trust that it's already working, and keep negative thoughts out.</span></li>
+          <li><b>Surrender</b><span>Ask, do your best, then let go of the outcome.</span></li>
+          <li><b>Pray for others</b><span>Pray for loved ones, for people who hurt you, and for people you don't even know.</span></li>
+        </ol>
+      </aside>
+    </main>
+  </body>
+</html>
