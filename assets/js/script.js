@@ -5,6 +5,7 @@
 
   /* ---------- what each section says ---------- */
   const HAIL = '<span class="ar" lang="ar" dir="rtl">السلام عليك يا مريم</span>';
+  const ABANA = '<span class="ar" lang="ar" dir="rtl">أبانا الذي في السماوات</span>';
   const decade = (n, title, text) => ({
     title: n + ". " + title,
     label: "Decade " + n + ": " + title,
@@ -13,8 +14,8 @@
   const sections = [
     {
       title: "The cross",
-      html: `<p>Sit quietly for ${MINUTES} minutes. Don’t say anything. Let your mind clear and stay present with God.</p>
-        <p>When you’re ready, pray the Abana (Our Father).</p>
+      html: `<p>Sit quietly for ${MINUTES} minutes. Don’t say anything. Clear your mind and stay present, then:</p>
+        <p class="do"><span>Our Father</span>${ABANA}</p>
         <div class="btns"><button type="button" id="go"></button><button type="button" id="reset">Reset</button></div>`,
     },
     {

@@ -115,8 +115,8 @@ main {
   stroke: transparent;
   pointer-events: all;
 }
-.sec:focus-visible .hit {
-  stroke: #dc655833;
+.sec:focus-visible:not(.on) .fill {
+  stroke: var(--red);
 }
 @media (hover: hover) {
   .sec:not(.on):hover .fill {
